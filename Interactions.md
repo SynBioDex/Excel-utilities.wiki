@@ -35,6 +35,7 @@ _Process:_
 
 
 3. ** repressor**
+
 Generates an SBOL ModuleDefinition for a DNA sequence and its repressor protein(s).
 
 _Args:_
@@ -51,6 +52,7 @@ _Process:_
 * ModuleDefinition and all associated entities (functional components, interactions, participations) are added to the SBOL document
 
 4. **activator**
+
 Generates an SBOL ModuleDefinition for a DNA sequence and its activator protein(s).
 
 _Args:_
